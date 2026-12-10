@@ -21,17 +21,37 @@
     </head>
     <body>
         <div id="sidebar">
-            <button class="side-btn" onclick="CloseSidebar();" style="--btn-icon: '#'">Home</button>
-            <button class="side-btn" onclick="CloseSidebar();" style="--btn-icon: '!'">Games</button>
-            <button class="side-btn" onclick="CloseSidebar();" style="--btn-icon: '$'">Socials</button>
-            <button class="side-btn" onclick="CloseSidebar();" style="--btn-icon: '&quot;'">Blackfire Interactive</button>
+            <button class="side-btn" onclick="CloseSidebar(); document.location='#home'" style="--btn-icon: '#'">Home</button>
+            <button class="side-btn" onclick="CloseSidebar(); document.location='#games'" style="--btn-icon: '!'">Games</button>
+            <button class="side-btn" onclick="CloseSidebar(); document.location='#socials'" style="--btn-icon: '$'">Socials</button>
+            <button class="side-btn" onclick="CloseSidebar(); document.location='#bfi'" style="--btn-icon: '&quot;'">Blackfire Interactive</button>
         </div>
 
         <div id="sidebar-ham">
             <button id="ham-btn" onclick="ToggleSidebar();">%</button>
         </div>
 
-        <div id="content" onclick="CloseSidebar();"></div>
+        <div id="content" onclick="CloseSidebar();">
+            <section id="home-page">
+                home
+            </section>
+
+            <section id="games-page">
+                games
+            </section>
+
+            <section id="socials-page">
+                socials
+            </section>
+
+            <section id="bfi-page">
+                bfi
+            </section>
+
+            <section id="nopage">
+                nopage
+            </section>
+        </div>
 
         <script src="resources/scripts/index.js"></script>
     </body>

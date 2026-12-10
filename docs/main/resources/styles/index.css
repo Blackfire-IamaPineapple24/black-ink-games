@@ -82,6 +82,12 @@ button
     width: calc(100% - var(--sidebar-width));
     z-index: 1;
 }
+
+#home-page {display: none;}
+#games-page {display: none;}
+#socials-page {display: none;}
+#bfi-page {display: none;}
+#nopage {display: none;}
 /* #endregion */
 
 /* #region CLASSES */
