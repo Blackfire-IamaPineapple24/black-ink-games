@@ -5,6 +5,9 @@
 {
     --sidebar-width: 320px;
     --btn-icon: "";
+
+    --sidebar-open-duration: 0.3s;
+    --mobi-sidebar-width: var(--sidebar-width);
 }
 /* #endregion */
 
@@ -116,6 +119,20 @@ button
     src: url("../fonts/MaterialIcons.ttf");
 }
 /* #endregion */
+        
+/* #region -- ANIMATIONS ------------------------ */
+@keyframes openSidebar
+{
+    from {width: 45px;}
+    to {width: var(--mobi-sidebar-width);}
+}
+
+@keyframes openSidebarButtons
+{
+    from {color: rgba(0, 0, 0, 0);}
+    to {color: rgba(255, 255, 255, 1);}
+}
+/* #endregion ----------------------------------- */
 /* #endregion ------------------------------------------------------------------------------------- */
 
 /* #region MOBILE --------------------------------------------------------------------------------- */
@@ -126,6 +143,25 @@ button
 
     /* #region IDs */
     #sidebar {display: none;}
+    #sidebar.open
+    {
+        background-color: rgba(0, 0, 0, 0.6);
+        display: flex;
+        animation-name: openSidebar;
+        animation-duration: var(--sidebar-open-duration);
+        width: var(--mobi-sidebar-width);
+    }
+
+    #sidebar.open .side-btn
+    {
+        padding-left: 40px;
+        padding-right: 20px;
+        overflow: hidden;
+        text-overflow: clip;
+        text-wrap: nowrap;
+        animation-name: openSidebarButtons;
+        animation-duration: var(--sidebar-open-duration);
+    }
 
     #sidebar-ham {display: block;}
 
