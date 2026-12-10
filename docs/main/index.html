@@ -21,17 +21,17 @@
     </head>
     <body>
         <div id="sidebar">
-            <button class="side-btn" style="--btn-icon: '#'">Home</button>
-            <button class="side-btn" style="--btn-icon: '!'">Games</button>
-            <button class="side-btn" style="--btn-icon: '$'">Socials</button>
-            <button class="side-btn" style="--btn-icon: '&quot;'">Blackfire Interactive</button>
+            <button class="side-btn" onclick="CloseSidebar();" style="--btn-icon: '#'">Home</button>
+            <button class="side-btn" onclick="CloseSidebar();" style="--btn-icon: '!'">Games</button>
+            <button class="side-btn" onclick="CloseSidebar();" style="--btn-icon: '$'">Socials</button>
+            <button class="side-btn" onclick="CloseSidebar();" style="--btn-icon: '&quot;'">Blackfire Interactive</button>
         </div>
 
         <div id="sidebar-ham">
-            <button id="ham-btn">%</button>
+            <button id="ham-btn" onclick="ToggleSidebar();">%</button>
         </div>
 
-        <div id="content"></div>
+        <div id="content" onclick="CloseSidebar();"></div>
 
         <script src="resources/scripts/index.js"></script>
     </body>
