@@ -1,0 +1,175 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+/* #region MAIN ----------------------------------------------------------------------------------- */
+/* #region VARIABLES */
+:root
+{
+    --social-width: 300px;
+}
+/* #endregion */
+
+/* #region BUILT IN */
+body
+{
+    background-color: rgba(25, 25, 25, 1);
+    color: rgba(255, 255, 255, 1);
+    font-family: 'JetBrains Mono', monospace;
+    margin: 0px;
+    padding: 0px;
+}
+/* #endregion */
+
+/* #region IDs */
+#container
+{
+    margin: auto;
+    width: 75%;
+}
+
+#banner
+{
+    margin: auto;
+    padding-top: 20px;
+    width: 90%;
+}
+#banner-img
+{
+    border-radius: 15px;
+    width: 100%;
+}
+
+#header
+{
+    display: flex;
+    flex-direction: row;
+    margin: auto;
+    max-width: 90%;
+    width: min-content;
+    align-items: center;
+}
+
+#pfp
+{
+    width: max-content;
+    min-width: 50px;
+    max-width: 150px;
+    margin: 20px;
+    margin-left: 0px;
+}
+#pfp-img
+{
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+}
+
+#name
+{
+    margin-left: 15px;
+    font-size: 5vw;
+}
+/* Setting a max font size because CSS doesn't have a built in property for that */
+@media (min-width: 700px) {#name{font-size: 30pt;}}
+/* #endregion */
+
+/* #region CLASSES */
+.divider
+{
+    width: 100%;
+    margin-top: 35px;
+    margin-bottom: 35px;
+    border-top: 1px solid rgba(100, 100, 100, 1);
+}
+
+.content
+{
+    margin: auto;
+    width: 90%;
+    text-align: center;
+}
+
+.gallery
+{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.social-panel
+{
+    display: flex;
+    flex-direction: row;
+    padding: 10px;
+    margin: 15px;
+    max-width: var(--social-width);
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgba(100, 100, 100, 1);
+    background-color: rgba(50, 50, 50, 1);
+}
+.social-icon{max-height: 50px;}
+.social-text
+{
+    display: flex;
+    margin-left: 10px;
+    max-width: calc(var(--social-width) - ((50 / 100) * var(--social-width)));
+    flex-direction: column;
+}
+.social-name{margin: 0px;}
+.social-link
+{
+    color: rgba(255, 255, 255, 1);
+    text-decoration: none;
+    white-space: nowrap;        
+    overflow: hidden;          
+    text-overflow: ellipsis;  
+}
+.social-link:hover{text-decoration: underline;}
+
+.link-panel
+{
+    padding: 10px;
+    margin: 15px;
+    border-radius: 10px;
+    border-style: solid;
+    border-width: 1px;
+    border-color: rgba(100, 100, 100, 1);
+    background-color: rgba(50, 50, 50, 1);
+}
+.page-link
+{
+    color: rgba(255, 255, 255, 1);
+    text-decoration: none;
+}
+.page-link:hover{text-decoration: underline;}
+/* #endregion */
+/* #endregion ------------------------------------------------------------------------------------- */
+
+/* #region MOBILE --------------------------------------------------------------------------------- */
+@media (max-width: 500px)
+{
+    /* #region BUILT IN */
+    /* #endregion */
+
+    /* #region IDs */
+    #container{width: 100%;}
+
+    #banner
+    {
+        padding-top: 0px;
+        width: 100%;
+    }
+    #banner-img {border-radius: 0px;}
+    /* #endregion */
+
+    /* #region CLASSES */
+    .social-panel{margin: 5px;}
+    .social-link:hover{text-decoration: none;}
+    .social-link:active{text-decoration: underline;}
+
+    .link-panel{margin: 5px;}
+    .page-link:hover{text-decoration: none;}
+    .page-link:active{text-decoration: underline;}
+    /* #endregion */
+}
+/* #endregion ------------------------------------------------------------------------------------- */

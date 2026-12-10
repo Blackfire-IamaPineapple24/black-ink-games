@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="512"
+   height="512"
+   viewBox="0 0 512 512"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="BIGLogoSquare.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="px"
+     showborder="false"
+     inkscape:zoom="1.4142136"
+     inkscape:cx="238.64854"
+     inkscape:cy="247.13382"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer2" />
+  <defs
+     id="defs1">
+    <rect
+       x="8.4852813"
+       y="12.727922"
+       width="495.68185"
+       height="203.64675"
+       id="rect2" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#fffee3;stroke:#000000;stroke-width:0;fill-opacity:1"
+       id="rect1"
+       width="512"
+       height="512"
+       x="0"
+       y="0" />
+  </g>
+  <g
+     inkscape:groupmode="layer"
+     id="layer2"
+     inkscape:label="Layer 2">
+    <path
+       d="m 236.33203,268.76367 c -19.00253,-0.0328 -34.87333,0.31652 -53.61133,2.125 -10.57089,1.02024 -37.79494,5.11293 -47.88867,6.58008 -29.01548,4.6327 -19.17322,2.94945 -47.08203,7.82617 -13.220228,2.31007 -24.780264,4.44375 -38.003906,6.54688 -5.210617,0.8287 -10.421842,1.66371 -15.683594,2.34179 -4.688817,0.60425 -9.434928,1.00282 -14.152344,1.50391 C 11.065977,296.2188 7.3153668,296.58781 0,296.58789 V 300.69141 512 h 512 v -212.22852 -2.99609 c -22.57889,0.46985 -45.189,-0.82085 -67.41211,-3.48828 -7.44113,-1.07786 -14.91885,-2.05155 -22.32227,-3.23438 -7.13402,-1.13978 -14.18142,-2.50069 -21.27929,-3.73242 -7.88128,-1.36768 -15.75069,-2.76449 -23.65821,-4.0664 -8.60464,-1.4167 -17.21023,-2.83806 -25.875,-4.08985 -25.48721,-3.68212 -31.19289,-4.02021 -57.32226,-6.76562 -9.99281,-0.70862 -19.95116,-1.66788 -29.97852,-2.125 -9.2545,-0.4219 -18.54318,-0.49379 -27.82031,-0.50977 z"
+       style="stroke:#000000;stroke-width:0;fill:#000000;stroke-dasharray:none"
+       id="path2" />
+    <text
+       xml:space="preserve"
+       id="text2"
+       style="fill:#000000;text-orientation:auto;stroke-width:0;font-size:192px;-inkscape-font-specification:'JetBrains Mono Light';font-family:'JetBrains Mono';word-spacing:0px;letter-spacing:0px;text-align:center;font-weight:300;stroke:#000000;writing-mode:lr-tb;direction:ltr;fill-opacity:1;stroke-dasharray:none;white-space:pre;shape-inside:url(#rect2);font-style:normal;font-stretch:normal;font-variant:normal" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:300;font-stretch:normal;font-size:192px;font-family:'JetBrains Mono';-inkscape-font-specification:'JetBrains Mono Light';text-align:center;letter-spacing:0px;word-spacing:0px;writing-mode:lr-tb;direction:ltr;text-anchor:middle;fill:#00fffa;fill-opacity:1;stroke:#000000;stroke-width:0;stroke-dasharray:none;opacity:0.67835366"
+       x="253.85133"
+       y="329.51175"
+       id="text3"><tspan
+         sodipodi:role="line"
+         id="tspan3"
+         x="253.85133"
+         y="329.51175">BIG</tspan></text>
+  </g>
+</svg>

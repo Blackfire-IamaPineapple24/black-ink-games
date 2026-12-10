@@ -1,40 +1,123 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title> Carrot's Diner! </title>
-    <link rel="stylesheet" href="/fnac/resources/style.css">
-</head>
-<body>
-    <p style="display: none;"> PdrEsPYEFyY </p>
-    <div id="content">
-        <div id="banner">
-            Carrot's Diner!
+<html>
+    <head>
+        <title> Carrot's! </title>
+        <meta lang="en-GB">
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="resources/styles/style.css">
+        <link rel="icon" href="resources/images/favicon.ico">
+        <script src="resources/scripts/script.js"></script>
+    </head>
+    <body>
+        <div id="desk-navbar">
+            <img id="logo" src="resources/images/logo.webp" onclick="SetPage('home'); document.location='#'; ForceCloseMobiNav();">
+
+            <div id="desk-nav-buttons">
+                <button class="desk-nav-button" onclick="SetPage('menu'); document.location='#menu'"> Menu </button>
+                <button class="desk-nav-button" onclick="SetPage('teasers'); document.location='#teasers'"> Teasers </button>
+            </div>
+
+            <div id="mobi-nav-buttons">
+                <button id="mobi-ham" onclick="ToggleMobiNav();"> --- </button>
+            </div>
         </div>
 
-        <div id="main">
-            <h1> Welcome to fun! </h1>
-            <p> Here at Carrot's, we aim to create a fun environment for the whole family. </p>
-            <p> Our restaraunt is designed for safety and hosts lots of fun activities for your children!</br>
-            At the bottom of this page, you'll find links to our facilities and our menu. </p>
+        <div id="mobi-navigation">
+            <button class="mobi-nav-button" onclick="document.location='#menu'; ToggleMobiNav();"> Menu </button>
+            <button class="mobi-nav-button" onclick="document.location='#teasers'; ToggleMobiNav();"> Teasers </button>
         </div>
 
-        <div style="white-space: nowrap; overflow-x: auto; border: 2px ridge #000; padding: 5px; background: #d0d0d0;">
-            <img src="null.gif" height="100">
-            <img src="null.gif" height="100">
-            <img src="null.gif" height="100">
-            <img src="null.gif" height="100">
-            <img src="null.gif" height="100">
-            <img src="null.gif" height="100"> <!--Dave, what did you do with all the image files??? Also you're using Null wrong. - IC -->
-            <img src="null.gif" height="100">
-            <img src="null.gif" height="100">
-            <img src="null.gif" height="100">
-            <img src="null.gif" height="100">
+        <div id="container">
+            <section id="home-page">
+                <h1> Carrot's! </h1>
+                <h2> Welcome to fun! </h2>
+                <p> At Carrot's!, we aim to create a fun and welcoming environment for the whole family. </p>
+
+                <p> Our restaurant is designed for safety and hosts lots of fun activities for children,
+                <br> plus plenty of fun for adults later in the day. </p>
+
+                <h2> Activities </h2>
+
+                <h3> Arcade </h3>
+                <p> We have an arcade with lots of fun games adjacent to the main dining area. </p>
+
+                <h3> Playplace </h3>
+                <p> Upstairs, we have a huge playplace for kids to play in! It's guarded 24/7 by our state
+                <br> of the art security system, so it's completely safe! </p>
+
+                <h2> Our Location </h2>
+                <button id="location-drop-btn" onclick="ToggleLocDrop();"> • </button>
+                <div id="location-drop">
+                    <br>
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d228.81363515793578!2d-122.10208486035191!3d37.41950676708689!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sen!2suk!4v1792632880292!5m2!1sen!2suk" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+                </div>
+
+                <h2> Party Rooms </h2>
+                <p> Our four party rooms are available to rent out for private events. </p>
+                <p> Inquiries: please contact <a href="mailto:carrots-info@guerrillamail.com">carrots-info@guerrillamail.com</a>. </p>
+                <p style="color: rgba(255, 0, 0, 1);"> NOTICE: CURRENTLY CLOSED - NO REPLIES WILL BE RECIEVED </p>
+            </section>
+
+            <section id="menu-page">
+                <h1> Menu </h1>
+                <p> Ask for a kid's portion for a 20% discount! </p>
+
+                <h2> Pizzas </h2>
+                <ul>
+                    <li> Margharita ---- $4.50 </li>
+                    <li> Pepperoni ---- $5.00 </li>
+                    <li> BBQ Chicken ---- $5.00 </li>
+                    <li> Hawaiian ---- $5.50 </li>
+                    <li> Galic Chicken ---- $5.00 </li>
+                    <li> Create your own ---- $6.50 </li>
+                </ul>
+
+                <h2> Sandwiches </h2>
+                <ul>
+                    <li> Pimento Cheese ---- $2.00 </li>
+                    <li> Meatball ---- $2.50 </li>
+                    <li> Grilled Cheese ---- $3.00 </li>
+                    <li> Ham & Cheese ---- $2.00 </li>
+                    <li> Chicken ---- $3.00 </li>
+                    <li> Sausage ---- $2.50 </li>
+                </ul>
+                
+                <h2> Soups, Salads & Pasta </h2>
+                <ul>
+                    <li> Tomato Soup ---- $3.00 </li>
+                    <li> Chicken Soup ---- $3.50 </li>
+                    <li> Ceasar Salad ---- $1.50 </li>
+                    <li> Spaghetti Bolognese ---- $4.00 </li>
+                    <li> Spaghitti Carbonara ---- $3.50 </li>
+                </ul>
+
+                <h2> Sides </h2>
+                <ul>
+                    <li> Fries ---- $1.00 </li>
+                    <li> Garlic Bread ---- $0.50 </li>
+                    <li> Mozarella Sticks ---- $1.00 </li>
+                </ul>
+            </section>
+
+            <section id="teasers-page">
+                <h1> Teasers </h1>
+                <p> Nothing here yet :P </p>
+                
+                <h2> Disclaimer </h2>
+                <p> In case you couldn't tell, this webpage is for a fictional restaurant. The email on the homepage leads nowhere, the location is a random junction, etc. </p>
+                <p> Any resemblance to real companies, websites, locations, people etc. are purely coincidental. </p>
+                <div id="PdrEsPYEFyY"> fnac/x </div>
+            </section>
+
+            <section id="nopage">
+                <h1> 404 </h1>
+                <p> Page not found. </p>
+            </section>
         </div>
 
-        <div id="footer">
-            © 2016 Carrot's Diner. All rights reserved. <a href="/fnac/menu.html"> Menu </a> <a href="/fnac/devlog.html"> Devlog </a> <a href="/projects.html"> Back </a>
-        </div>
-    </div>
-</body>
+        <footer id="footer">
+            <p> © 2016 Carrot's! Entertainment LTD. </p>
+        </footer>
+    </body>
 </html>
