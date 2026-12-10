@@ -61,12 +61,17 @@ button
 
 #ham-btn
 {
+    background-color: rgba(255, 254, 227, 1);
     font-family: 'Material Icons';
     font-size: 20pt;
     width: 100%;
     height: 100%;
     border-style: none;
     border-radius: 0%;
+}
+#ham-btn:active
+{
+    background-color: rgba(235, 230, 200, 1);
 }
 
 #content
@@ -139,6 +144,11 @@ button
 @media (max-width: 600px)
 {
     /* #region BUILT IN */
+    body
+    {
+        background-image: none;
+        background-color: rgba(25, 25, 25, 1);
+    }
     /* #endregion */
 
     /* #region IDs */
@@ -150,6 +160,7 @@ button
         animation-name: openSidebar;
         animation-duration: var(--sidebar-open-duration);
         width: var(--mobi-sidebar-width);
+        max-width: 100%;
     }
 
     #sidebar.open .side-btn
