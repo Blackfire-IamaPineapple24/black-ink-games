@@ -27,6 +27,7 @@ function ClearPage() // unloads every page
     document.getElementById('games-page').style.display = 'none';
     document.getElementById('socials-page').style.display = 'none';
     document.getElementById('bfi-page').style.display = 'none';
+    document.getElementById('nopage').style.display = 'none';
 }
 
 function SetPage(page) // loads specified page
