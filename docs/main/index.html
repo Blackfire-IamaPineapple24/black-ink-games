@@ -24,11 +24,8 @@
             <button class="side-btn" onclick="CloseSidebar(); document.location='#home'" style="--btn-icon: '#'">Home</button>
             <button class="side-btn" onclick="CloseSidebar(); document.location='#games'" style="--btn-icon: '!'">Games</button>
             <button class="side-btn" onclick="CloseSidebar(); document.location='#socials'" style="--btn-icon: '$'">Socials</button>
+            <!-- <button class="side-btn" onclick="CloseSidebar(); document.location='https://blackfire-interactive.co.uk'" style="--btn-icon: '&quot;'">Blackfire Interactive</button> -->
             <button class="side-btn" onclick="CloseSidebar(); document.location='#bfi'" style="--btn-icon: '&quot;'">Blackfire Interactive</button>
-        </div>
-
-        <div id="sidebar-ham">
-            <button id="ham-btn" onclick="ToggleSidebar();">%</button>
         </div>
 
         <div id="content" onclick="CloseSidebar();">
@@ -47,6 +44,11 @@
                         <img src="https://img.itch.zone/aW1hZ2UvMzQ3OTI0OS8yMTY3MjI4Mi5wbmc=/original/CaXV0S.png">
                         <h3>You Can't Prove Anything!</h3>
                         <a href="https://black-ink-games.itch.io/you-cant-prove-anything">View</a>
+                    </div>
+                    <div class="game-panel">
+                        <img src="https://m.gjcdn.net/game-thumbnail/500/826404-crop0_23_741_439-u88vsgum-v4.webp">
+                        <h3>Five Nights at Carrot's</h3>
+                        <a href="https://gamejolt.com/games/five_nights_at_carrots/826404">View</a>
                     </div>
                     <div class="game-panel">
                         <img src="https://m.gjcdn.net/game-thumbnail/500/826404-crop0_23_741_439-u88vsgum-v4.webp">
@@ -87,13 +89,19 @@
             </section>
 
             <section id="bfi-page">
-                bfi
+                <h1>Blackfire Interactive</h1>
+                <p>Blackfire interactive is the game "studio" I'm attempting to run with a friend of mine. Info is on that site.</p>
+                <img src="https://blackfire-interactive.co.uk/resources/images/text-logo.webp" id="bfi-logo">
             </section>
 
             <section id="nopage">
                 <h1>ERROR</h1>
                 <p>That page does not exist. Check the spelling and try again.</p>
             </section>
+        </div>
+
+        <div id="sidebar-ham">
+            <button id="ham-btn" onclick="ToggleSidebar();">%</button>
         </div>
 
         <script src="resources/scripts/index.js"></script>

@@ -65,6 +65,19 @@ p
     z-index: 3;
 }
 
+#content
+{
+    position: fixed;
+    padding-left: 20px;
+    background-color: rgba(25, 25, 25, 1);
+    color: rgba(255, 255, 255, 1);
+    margin-left: var(--sidebar-width);
+    height: 100vh;
+    width: calc(100% - var(--sidebar-width));
+    z-index: 1;
+    overflow-y: scroll;
+}
+
 #sidebar-ham
 {
     display: none;
@@ -90,19 +103,6 @@ p
     background-color: rgba(235, 230, 200, 1);
 }
 
-#content
-{
-    position: fixed;
-    padding-left: 20px;
-    background-color: rgba(25, 25, 25, 1);
-    color: rgba(255, 255, 255, 1);
-    margin-left: var(--sidebar-width);
-    height: 100vh;
-    width: calc(100% - var(--sidebar-width));
-    z-index: 1;
-    overflow-y: scroll;
-}
-
 #home-logo
 {
     margin: 20px;
@@ -110,6 +110,12 @@ p
     margin-bottom: 0px;
     width: 250px;
     border-radius: 50%;
+}
+
+#bfi-logo
+{
+    width: 100%;
+    max-width: 300px;
 }
 
 #home-page {display: none;}
@@ -133,12 +139,12 @@ p
 .side-btn:hover
 {
     background-color: rgba(0, 0, 0, 0.4);
-    color: rgba(255, 255, 255, 1);
+    color: rgba(81, 254, 242, 1);
 }
 .side-btn:active
 {
     background-color: rgba(0, 0, 0, 0.8);
-    color: rgba(255, 255, 255, 1);
+    color: rgba(81, 254, 242, 1);
     transition: 0.5s linear color;
 }
 .side-btn::after
@@ -155,6 +161,7 @@ p
     display: flex;
     flex-wrap: wrap;
     margin-top: 10px;
+    margin-right: 20px;
 }
 
 .game-panel
@@ -164,7 +171,7 @@ p
     border-color: rgba(70, 70, 70, 1);
     border-style: solid;
     border-width: 1px;
-    border-radius: 15px;
+    border-radius: 0%;
     width: fit-content;
     max-width: calc(100% -20px);
     height: fit-content;
@@ -192,7 +199,7 @@ p
     text-decoration: none;
     margin: auto;
     margin-bottom: 10px;
-    border-radius: 5px;
+    border-radius: 0%;
     border-style: solid;
     border-width: 1px;
     border-color: rgba(70, 70, 70, 1);
@@ -210,7 +217,7 @@ p
     border-color: rgba(70, 70, 70, 1);
     border-style: solid;
     border-width: 1px;
-    border-radius: 15px;
+    border-radius: 0%;
     width: fit-content;
     height: fit-content;
     margin: 5px;
@@ -232,7 +239,7 @@ p
     text-decoration: none;
     margin: auto;
     margin-bottom: 10px;
-    border-radius: 5px;
+    border-radius: 0%;
     border-style: solid;
     border-width: 1px;
     border-color: rgba(70, 70, 70, 1);
@@ -257,12 +264,6 @@ p
 {
     from {width: 45px;}
     to {width: var(--mobi-sidebar-width);}
-}
-
-@keyframes openSidebarButtons
-{
-    from {color: rgba(0, 0, 0, 0);}
-    to {color: rgba(255, 255, 255, 1);}
 }
 /* #endregion ----------------------------------- */
 /* #endregion ------------------------------------------------------------------------------------- */
@@ -297,25 +298,35 @@ p
         overflow: hidden;
         text-overflow: clip;
         text-wrap: nowrap;
-        animation-name: openSidebarButtons;
-        animation-duration: var(--sidebar-open-duration);
     }
 
     #sidebar-ham {display: block;}
 
     #content
     {
+        position: static;
+        background-color: rgba(0, 0, 0, 0);
         padding-left: 5px;
         margin-left: 0px;
         width: 100%;
-        padding-bottom: 48px;
+        margin-bottom: 50px;
     }
     /* #endregion */
 
     /* #region CLASSES */
     .side-btn {color: rgba(255, 255, 255, 1);}
-    .side-btn:hover {background-color: rgba(0, 0, 0, 0);}
-    .side-btn:active {background-color: rgba(0, 0, 0, 0.8);}
+    .side-btn:hover
+    {
+        background-color: rgba(0, 0, 0, 0);
+        color: rgba(255, 255, 255, 1);
+    }
+    .side-btn:active
+    {
+        background-color: rgba(0, 0, 0, 0.8);
+        color: rgba(81, 254, 242, 1);
+    }
+
+    .gallery {margin-right: 10px;}
 
     .game-panel a:hover {background-color: rgba(25, 25, 25, 1);}
     .social-panel a:hover {background-color: rgba(25, 25, 25, 1);}
