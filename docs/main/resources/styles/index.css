@@ -75,7 +75,7 @@ p
     height: 100vh;
     width: calc(100% - var(--sidebar-width));
     z-index: 1;
-    overflow-y: scroll;
+    overflow-y: auto;
 }
 
 #sidebar-ham
@@ -312,6 +312,7 @@ p
         width: 100%;
         padding-bottom: 48px;
         overflow-y: auto;
+        box-sizing: border-box;
     }
     /* #endregion */
 
