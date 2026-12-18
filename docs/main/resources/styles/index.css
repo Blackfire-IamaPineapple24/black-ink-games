@@ -98,10 +98,7 @@ p
     border-style: none;
     border-radius: 0%;
 }
-#ham-btn:active
-{
-    background-color: rgba(235, 230, 200, 1);
-}
+#ham-btn:active {background-color: rgba(235, 230, 200, 1);}
 
 #home-logo
 {
@@ -148,7 +145,6 @@ p
 {
     background-color: rgba(0, 0, 0, 0.8);
     color: rgba(81, 254, 242, 1);
-    transition: 0.5s linear color;
 }
 .side-btn::after
 {
@@ -322,8 +318,8 @@ p
     .side-btn {color: rgba(255, 255, 255, 1);}
     .side-btn:hover
     {
-        background-color: rgba(0, 0, 0, 0);
-        color: rgba(255, 255, 255, 1);
+        background-color: rgba(0, 0, 0, 0.8);
+        color: rgba(81, 254, 242, 1);
     }
     .side-btn:active
     {
@@ -333,8 +329,8 @@ p
 
     .gallery {margin-right: 10px;}
 
-    .img-panel a:hover {background-color: rgba(25, 25, 25, 1);}
-    .text-panel a:hover {background-color: rgba(25, 25, 25, 1);}
+    .img-panel a:hover {background-color: rgba(70, 70, 70, 1);}
+    .text-panel a:hover {background-color: rgba(70, 70, 70, 1);}
     /* #endregion */
 }
 /* #endregion ------------------------------------------------------------------------------------- */
