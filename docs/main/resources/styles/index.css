@@ -114,8 +114,11 @@ p
 
 #bfi-logo
 {
-    width: 100%;
-    max-width: 300px;
+    margin: 20px;
+    margin-left: 0px;
+    margin-bottom: 0px;
+    width: 250px;
+    border-radius: 50%;
 }
 
 #home-page {display: none;}
@@ -164,7 +167,7 @@ p
     margin-right: 20px;
 }
 
-.game-panel
+.img-panel
 {
     background-color: rgba(0, 0, 0, 1);
     color: rgba(255, 255, 255, 1);
@@ -178,19 +181,19 @@ p
     margin: 5px;
     text-align: center;
 }
-.game-panel img
+.img-panel img
 {
     border-radius: 15px;
     margin: 10px;
     width: calc(100% - 20px);
     max-width: 380px;
 }
-.game-panel h3
+.img-panel h3
 {
     margin-top: 5px;
     margin-bottom: 5px;
 }
-.game-panel a
+.img-panel a
 {
     display: block;
     width: fit-content;
@@ -207,10 +210,10 @@ p
     padding-left: 15px;
     padding-right: 15px;
 }
-.game-panel a:hover {background-color: rgba(40, 40, 40, 1);}
-.game-panel a:active {background-color: rgba(70, 70, 70, 1);}
+.img-panel a:hover {background-color: rgba(40, 40, 40, 1);}
+.img-panel a:active {background-color: rgba(70, 70, 70, 1);}
 
-.social-panel
+.text-panel
 {
     background-color: rgba(0, 0, 0, 1);
     color: rgba(255, 255, 255, 1);
@@ -224,13 +227,13 @@ p
     text-align: center;
     padding: 7px;
 }
-.social-panel h3
+.text-panel h3
 {
     margin: 10px;
     margin-top: 5px;
     margin-bottom: 5px;
 }
-.social-panel a
+.text-panel a
 {
     display: block;
     width: fit-content;
@@ -247,8 +250,8 @@ p
     padding-left: 15px;
     padding-right: 15px;
 }
-.social-panel a:hover {background-color: rgba(40, 40, 40, 1);}
-.social-panel a:active {background-color: rgba(70, 70, 70, 1);}
+.text-panel a:hover {background-color: rgba(40, 40, 40, 1);}
+.text-panel a:active {background-color: rgba(70, 70, 70, 1);}
 /* #endregion */
 
 /* #region FONTS */
@@ -331,8 +334,8 @@ p
 
     .gallery {margin-right: 10px;}
 
-    .game-panel a:hover {background-color: rgba(25, 25, 25, 1);}
-    .social-panel a:hover {background-color: rgba(25, 25, 25, 1);}
+    .img-panel a:hover {background-color: rgba(25, 25, 25, 1);}
+    .text-panel a:hover {background-color: rgba(25, 25, 25, 1);}
     /* #endregion */
 }
 /* #endregion ------------------------------------------------------------------------------------- */
