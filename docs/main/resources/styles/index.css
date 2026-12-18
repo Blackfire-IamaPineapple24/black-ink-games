@@ -57,7 +57,7 @@ p
     background-color: rgba(0, 0, 0, 0.2);
     backdrop-filter: blur(50px);
     width: var(--sidebar-width);
-    height: 100vh;
+    height: 100%;
     position: fixed;
     display: flex;
     flex-direction: column;
