@@ -173,3 +173,6 @@ body
     /* #endregion */
 }
 /* #endregion ------------------------------------------------------------------------------------- */
+
+/* Quick addition for older browsers, so the user knows where to look */
+@supports (display: grid) {.legacy-browser {display: none !important;}}
