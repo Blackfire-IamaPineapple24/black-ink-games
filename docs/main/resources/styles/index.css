@@ -183,7 +183,6 @@ p
 }
 .img-panel img
 {
-    border-radius: 15px;
     margin: 10px;
     width: calc(100% - 20px);
     max-width: 380px;
