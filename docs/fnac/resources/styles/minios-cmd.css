@@ -1,0 +1,51 @@
+/* #region ---------- FONTS */
+@import url('https://fonts.googleapis.com/css2?family=Courier+Prime:ital,wght@0,400;0,700;1,400;1,700&family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap');
+/* #endregion */
+
+/* #region ---------- BUILT-IN */
+body
+{
+    background-color: rgba(0, 0, 0, 1);
+    color: rgba(255, 255, 255, 1);
+    font-family: 'JetBrains Mono';
+    cursor: default;
+}
+
+::selection
+{
+    background-color: rgba(255, 255, 255, 1);
+    color: rgba(0, 0, 0, 1);
+}
+
+a
+{
+    color: rgba(240, 240, 240, 1);
+    text-decoration: none;
+    cursor: default;
+}
+a:hover
+{
+    text-decoration: underline;
+}
+/* #endregion */
+
+/* #region ---------- IDs */
+#input
+{
+    background-color: rgba(0, 0, 0, 0);
+    color: rgba(255, 255, 255, 1);
+    border-style: none;
+    outline-style: none;
+    font-family: 'JetBrains Mono';
+    font-size: 12pt;
+    cursor: default;
+    padding: none;
+    margin: none;
+    width: calc(100% - 240px);
+}
+
+#prompt
+{
+    white-space: pre-wrap;
+}
+/* #endregion */

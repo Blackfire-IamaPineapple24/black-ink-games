@@ -1,0 +1,231 @@
+/* #region -- Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Yarndings+12&display=swap');
+/* #endregion */
+
+/* #region -- Variables */
+:root
+{
+    --navbar-height: 100px;
+    --footer-height: 130px;
+    --container-sub: calc(var(--navbar-height) + var(--footer-height));
+}
+/* #endregion */
+
+/* #region -- Built-in */
+body
+{
+    margin: 0px;
+    padding: 0px;
+}
+/* #endregion */
+
+/* #region -- IDs */
+#desk-navbar
+{
+    display: flex;
+    vertical-align: middle;
+    width: 100%;
+    height: var(--navbar-height);
+    background-color: rgba(0, 105, 254, 1);
+}
+
+#logo
+{
+    width: 100px;
+    user-select: none;
+    cursor: pointer;
+}
+#logo:hover
+{
+  filter: brightness(140%);
+}
+#logo:active
+{
+  filter: brightness(150%);
+}
+
+#desk-nav-buttons
+{
+    display: block;
+    height: inherit;
+    user-select: none;
+}
+
+#mobi-nav-buttons
+{
+    display: none;
+    height: inherit;
+}
+
+#mobi-ham
+{
+    font-family: 'Yarndings 12';
+    background-color: rgba(0, 0, 0, 0);
+    color: rgba(255, 255, 255, 1);
+    font-size: 15pt;
+    border-style: none;
+    height: inherit;
+    width: 200px;
+    margin-left: 50px;
+}
+#mobi-ham:active
+{
+    background-color: rgba(255, 255, 255, 1);
+    color: rgba(0, 0, 0, 1);
+}
+
+#mobi-navigation
+{
+    display: none;
+    height: 100px;
+    width: 100%;
+    position: absolute;
+    background-color: rgba(255, 255, 255, 1);
+    border-bottom: 1px solid rgba(255, 145, 0, 1);
+}
+
+#container
+{
+    min-height: calc(100vh - var(--container-sub));
+    max-height: fit-content;
+    padding-left: 10px;
+    font-family: 'Press Start 2P';
+}
+#container h1, h2, h3, h4, h5, h6
+{
+    margin-top: 0px;
+    padding-top: 18px;
+    color: rgba(255, 145, 0, 1);
+}
+
+#PdrEsPYEFyY
+{
+    display: none;
+}
+
+#location-drop
+{
+    display: none;
+}
+#location-drop iframe
+{
+    min-width: 150px;
+    width: 40%;
+    max-width: 450px;
+    max-height: 400px;
+    min-height: 150px;
+    aspect-ratio: 3/3.1;
+}
+
+#location-drop-btn
+{
+    background-color: rgba(230, 230, 230, 1);
+    border-style: none;
+    height: 32px;
+    width: 128px;
+    font-family: 'Yarndings 12';
+    cursor: pointer;
+}
+#location-drop-btn:hover
+{
+    background-color: rgba(220, 220, 220, 1);
+}
+#location-drop-btn:active
+{
+    background-color: rgba(200, 200, 200, 1);
+}
+
+#footer
+{
+    display: flex;
+    height: var(--footer-height);
+    width: 100%;
+    background-color: rgba(230, 230, 230, 1);
+    font-family: 'Press Start 2P';
+    align-items: center;
+    justify-content: center;
+}
+/* #endregion */
+
+/* #region -- Built-in */
+.desk-nav-button
+{
+    background-color: rgba(0, 0, 0, 0);
+    color: rgba(255, 255, 255, 1);
+    font-family: 'Press Start 2P';
+    font-size: 15pt;
+    border-style: none;
+    height: inherit;
+    width: 200px;
+    margin-left: 50px;
+    cursor: pointer;
+}
+.desk-nav-button:hover
+{
+    background-color: rgba(255, 255, 255, 0.2);
+}
+.desk-nav-button:active
+{
+    background-color: rgba(255, 255, 255, 1);
+    color: rgba(0, 0, 0, 1);
+}
+
+.mobi-nav-button
+{
+    width: 100%;
+    height: 50%;
+    background-color: rgba(0, 0, 0, 0);
+    color: rgba(0, 0, 0, 1);
+    border: none;
+    font-family: 'Press Start 2P';
+}
+.mobi-nav-button:active
+{
+    background-color: rgba(0, 105, 254, 1);
+    color: rgba(255, 255, 255, 1);
+}
+/* #endregion */
+
+
+/* #region -- Mobile */
+@media (max-width: 600px)
+{
+    /* #region BUILT IN */
+    :root
+    {
+        --footer-height: 60px;
+    }
+    /* #endregion */
+
+    /* #region IDs */
+    #desk-nav-buttons
+    {
+        display: none;
+    }
+
+    #logo:hover
+    {
+        filter: brightness(100%);
+    }
+    #logo:active
+    {
+    filter: brightness(150%);
+    }
+
+    #mobi-nav-buttons
+    {
+        display: block;
+    }
+
+    #container
+    {
+        font-size: 8pt;
+    }
+
+    #footer
+    {
+        font-size: 6pt;
+    }
+    /* #endregion */
+}
+/* #endregion */

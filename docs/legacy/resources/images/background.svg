@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1200"
+   height="630"
+   viewBox="0 0 1200 630"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.2 (f4327f4, 2025-05-13)"
+   sodipodi:docname="BIGBannerPost.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#505050"
+     bordercolor="#eeeeee"
+     borderopacity="1"
+     inkscape:showpageshadow="0"
+     inkscape:pageopacity="0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#505050"
+     inkscape:document-units="px"
+     showborder="false"
+     inkscape:zoom="0.66428571"
+     inkscape:cx="494.51613"
+     inkscape:cy="241.6129"
+     inkscape:window-width="1920"
+     inkscape:window-height="1017"
+     inkscape:window-x="-8"
+     inkscape:window-y="-8"
+     inkscape:window-maximized="1"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1" />
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <rect
+       style="fill:#fffee3;stroke:#000000;stroke-width:0;fill-opacity:1"
+       id="rect1"
+       width="1200"
+       height="630"
+       x="0"
+       y="0" />
+    <path
+       d="m 1200,255.68766 c -36.685,14.83608 -73.2862,29.81313 -109.6016,45.25627 -9.9203,4.16398 -19.8616,8.29574 -29.7617,12.49215 -18.9363,8.02656 -30.9862,13.67809 -50.4551,20.74004 -24.7862,8.99067 -50.59174,16 -76.97457,21.02564 -25.60692,4.0628 -35.76728,6.31374 -62.18945,7.82214 -47.24453,2.69715 -94.37367,-2.80471 -140.3418,-11.4582 -12.79845,-2.44961 -25.62582,-4.80277 -38.39648,-7.34877 -28.01715,-5.58564 -55.89624,-11.62764 -83.8711,-17.35521 -22.41711,-4.58967 -67.61291,-13.66391 -89.83593,-18.17761 -14.80476,-3.00698 -29.60022,-6.04544 -44.4004,-9.06766 -20.96756,-4.30203 -59.35986,-12.27662 -81.08007,-16.36884 -34.78247,-6.55323 -70.08005,-12.96383 -105.96289,-13.17705 -10.97355,-0.0653 -21.91684,0.96647 -32.875,1.44913 -11.19888,1.44105 -22.51711,2.35039 -33.59571,4.3236 C 162.09164,286.27456 109.45925,310.6946 56.164062,332.14259 35.323622,340.45948 21.250968,346.42673 0,353.57016 V 361.56947 630 H 1200 V 264.22113 Z"
+       style="fill:#000000;stroke:#000000;stroke-width:0"
+       id="path2" />
+  </g>
+</svg>
